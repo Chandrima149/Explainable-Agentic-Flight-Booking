@@ -1,0 +1,110 @@
+{
+  "evaluation_date": "2026-10-31 11:24:30",
+  "total_test_cases": 10,
+  "successful_bookings": 10,
+  "booking_success_rate_percent": 100.0,
+  "average_response_time_sec": 23.94,
+  "average_flights_returned": 5.0,
+  "detailed_results": [
+    {
+      "id": "tc01",
+      "query": "Cheapest flight from DEL to BOM under 7000",
+      "success": true,
+      "response_time_sec": 5.12,
+      "num_flights_found": 5,
+      "selected_price": 2476.0,
+      "selected_stops": 0,
+      "explanation": "We chose the Air\u202fIndia flight AI\u2011868 because it is the cheapest option that still meets your budget of \u20b97,000.  \nThe scoring system gave the most weight to price (50\u202f%), then to flight time (30\u202f%) and to the number of stops (20\u202f%). AI\u2011868 is \u20b92,476, which is well below the limit, and it flies in 120..."
+    },
+    {
+      "id": "tc02",
+      "query": "Flight from BLR to DEL under 6000 with maximum 1 stop",
+      "success": true,
+      "response_time_sec": 13.68,
+      "num_flights_found": 5,
+      "selected_price": 4071.0,
+      "selected_stops": 0,
+      "explanation": "We chose the Air\u202fIndia flight AI\u2011505 because it is the cheapest option that still meets all of your preferences.  \nIt costs \u20b94,071, flies in 154\u202fminutes, and has no stops, so it gives you a quick, direct trip for under \u20b96,000.  \nThe system first filtered out every flight that was more expensive than..."
+    },
+    {
+      "id": "tc03",
+      "query": "I need a non-stop flight from CCU to HYD",
+      "success": true,
+      "response_time_sec": 30.33,
+      "num_flights_found": 5,
+      "selected_price": 2437.0,
+      "selected_stops": 0,
+      "explanation": "We picked the GO\u202fFIRST flight G8\u2011125 because it best balances the three things you care about: it\u2019s a non\u2011stop flight (0 stops), it\u2019s the cheapest of the non\u2011stop options (\u20b92\u202f437), and it takes only 130\u202fminutes. The system scored each flight using a weighted formula that values price most (50\u202f%), th..."
+    },
+    {
+      "id": "tc04",
+      "query": "Cheapest flight from BOM to BLR",
+      "success": true,
+      "response_time_sec": 11.04,
+      "num_flights_found": 5,
+      "selected_price": 2124.0,
+      "selected_stops": 0,
+      "explanation": "Here\u2019s why we chose the Indigo flight 6E\u20115338 for you:\n\n1. **Why this flight was selected** \u2013 It has the lowest price (\u20b92124) among all direct flights from BOM to BLR, and it\u2019s the fastest option at 94 minutes.  \n2. **Key trade\u2011offs considered** \u2013 We balanced three factors: price, travel time, and n..."
+    },
+    {
+      "id": "tc05",
+      "query": "Flight from DEL to HYD under 8000",
+      "success": true,
+      "response_time_sec": 25.82,
+      "num_flights_found": 5,
+      "selected_price": 2022.0,
+      "selected_stops": 0,
+      "explanation": "We chose the Vistara flight UK\u2011859 because it meets your budget of \u20b98,000 and offers a very short 130\u2011minute journey with no stops, which is the best balance of price, time, and convenience among the options that fit your budget.  \nThe system scored each flight using three factors: price (50\u202f%), dur..."
+    },
+    {
+      "id": "tc06",
+      "query": "Show me flights from MAA to DEL under 7500 prefer non-stop",
+      "success": true,
+      "response_time_sec": 41.16,
+      "num_flights_found": 5,
+      "selected_price": 2329.0,
+      "selected_stops": 0,
+      "explanation": "We chose flight **6E\u20112062 (Indigo)** because it meets all of your preferences: it\u2019s a non\u2011stop flight from MAA to DEL, and its price of \u20b92,329 is well below your \u20b97,500 budget.  \nThe scoring system weighed three factors\u2014price, travel time, and convenience (stops). 6E\u20112062 scored best overall because..."
+    },
+    {
+      "id": "tc07",
+      "query": "Cheapest flight from HYD to BOM under 6500",
+      "success": true,
+      "response_time_sec": 29.07,
+      "num_flights_found": 5,
+      "selected_price": 3096.0,
+      "selected_stops": 0,
+      "explanation": "We chose the Indigo flight **6E\u20115358** because it is the cheapest option that still meets all of your constraints.  \nYour budget of \u20b96,500 was the first filter \u2013 any flight costing more was removed.  \nAmong the remaining flights, we scored each one using a simple formula that values price (50\u202f%), fl..."
+    },
+    {
+      "id": "tc08",
+      "query": "Flight from CCU to DEL under 9000 with maximum 1 stop",
+      "success": true,
+      "response_time_sec": 28.05,
+      "num_flights_found": 5,
+      "selected_price": 3016.0,
+      "selected_stops": 0,
+      "explanation": "We picked **AI\u2011763 (Air India)** because it meets all of your preferences: it flies from CCU to DEL, costs \u20b93,016 (well under your \u20b99,000 budget), and has no stops, which is better than the maximum of one stop you allowed.  \n\nThe scoring system weighed three things: price, flight time, and convenien..."
+    },
+    {
+      "id": "tc09",
+      "query": "I want a cheap flight from BLR to HYD",
+      "success": true,
+      "response_time_sec": 9.12,
+      "num_flights_found": 5,
+      "selected_price": 1714.0,
+      "selected_stops": 0,
+      "explanation": "We picked the GO\u202fFIRST flight G8\u2011510 because it offers the lowest price (\u20b91714) and the shortest travel time (just 60\u202fminutes) with no layovers, which matches your request for a cheap, direct trip. The scoring system balances price, duration, and convenience, so a lower score means a better overall ..."
+    },
+    {
+      "id": "tc10",
+      "query": "Non-stop flight from DEL to MAA under 10000",
+      "success": true,
+      "response_time_sec": 45.98,
+      "num_flights_found": 5,
+      "selected_price": 2300.0,
+      "selected_stops": 0,
+      "explanation": "We chose the Vistara flight **UK\u2011835** because it is the cheapest non\u2011stop option that stays below your \u20b910,000 budget.  \nIts price of \u20b92,300 is lower than the other non\u2011stop flights (\u20b92,343 for Indigo) and its travel time of 169\u202fminutes is just as short.  \nWe applied two hard constraints: **zero st..."
+    }
+  ]
+}

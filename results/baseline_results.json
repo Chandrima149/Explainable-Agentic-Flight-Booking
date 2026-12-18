@@ -1,0 +1,110 @@
+{
+  "method": "Baseline (Traditional Price-only)",
+  "evaluation_date": "2026-10-31 11:30:01",
+  "total_test_cases": 10,
+  "successful_bookings": 10,
+  "booking_success_rate_percent": 100.0,
+  "average_response_time_sec": 0.2205,
+  "detailed_results": [
+    {
+      "id": "tc01",
+      "query": "Cheapest flight from DEL to BOM under 7000",
+      "success": true,
+      "response_time_sec": 0.2922,
+      "num_flights_found": 5,
+      "selected_price": 2409.0,
+      "selected_stops": 1,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc02",
+      "query": "Flight from BLR to DEL under 6000 with maximum 1 stop",
+      "success": true,
+      "response_time_sec": 0.3689,
+      "num_flights_found": 5,
+      "selected_price": 2723.0,
+      "selected_stops": 1,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc03",
+      "query": "I need a non-stop flight from CCU to HYD",
+      "success": true,
+      "response_time_sec": 0.2842,
+      "num_flights_found": 5,
+      "selected_price": 2437.0,
+      "selected_stops": 0,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc04",
+      "query": "Cheapest flight from BOM to BLR",
+      "success": true,
+      "response_time_sec": 0.247,
+      "num_flights_found": 5,
+      "selected_price": 2074.0,
+      "selected_stops": 1,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc05",
+      "query": "Flight from DEL to HYD under 8000",
+      "success": true,
+      "response_time_sec": 0.2757,
+      "num_flights_found": 5,
+      "selected_price": 2022.0,
+      "selected_stops": 0,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc06",
+      "query": "Show me flights from MAA to DEL under 7500 prefer non-stop",
+      "success": true,
+      "response_time_sec": 0.1612,
+      "num_flights_found": 5,
+      "selected_price": 2271.0,
+      "selected_stops": 0,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc07",
+      "query": "Cheapest flight from HYD to BOM under 6500",
+      "success": true,
+      "response_time_sec": 0.1253,
+      "num_flights_found": 5,
+      "selected_price": 2250.0,
+      "selected_stops": 1,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc08",
+      "query": "Flight from CCU to DEL under 9000 with maximum 1 stop",
+      "success": true,
+      "response_time_sec": 0.1137,
+      "num_flights_found": 5,
+      "selected_price": 2994.0,
+      "selected_stops": 1,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc09",
+      "query": "I want a cheap flight from BLR to HYD",
+      "success": true,
+      "response_time_sec": 0.1512,
+      "num_flights_found": 5,
+      "selected_price": 1694.0,
+      "selected_stops": 1,
+      "method": "Baseline (Price-only sorting)"
+    },
+    {
+      "id": "tc10",
+      "query": "Non-stop flight from DEL to MAA under 10000",
+      "success": true,
+      "response_time_sec": 0.1854,
+      "num_flights_found": 5,
+      "selected_price": 2300.0,
+      "selected_stops": 0,
+      "method": "Baseline (Price-only sorting)"
+    }
+  ]
+}

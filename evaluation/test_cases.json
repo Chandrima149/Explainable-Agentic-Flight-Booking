@@ -1,0 +1,74 @@
+[
+  {
+    "id": "tc01",
+    "query": "Cheapest flight from DEL to BOM under 7000",
+    "expected_origin": "DEL",
+    "expected_destination": "BOM",
+    "budget": 7000
+  },
+  {
+    "id": "tc02",
+    "query": "Flight from BLR to DEL under 6000 with maximum 1 stop",
+    "expected_origin": "BLR",
+    "expected_destination": "DEL",
+    "budget": 6000,
+    "max_stops": 1
+  },
+  {
+    "id": "tc03",
+    "query": "I need a non-stop flight from CCU to HYD",
+    "expected_origin": "CCU",
+    "expected_destination": "HYD",
+    "max_stops": 0
+  },
+  {
+    "id": "tc04",
+    "query": "Cheapest flight from BOM to BLR",
+    "expected_origin": "BOM",
+    "expected_destination": "BLR"
+  },
+  {
+    "id": "tc05",
+    "query": "Flight from DEL to HYD under 8000",
+    "expected_origin": "DEL",
+    "expected_destination": "HYD",
+    "budget": 8000
+  },
+  {
+    "id": "tc06",
+    "query": "Show me flights from MAA to DEL under 7500 prefer non-stop",
+    "expected_origin": "MAA",
+    "expected_destination": "DEL",
+    "budget": 7500,
+    "max_stops": 0
+  },
+  {
+    "id": "tc07",
+    "query": "Cheapest flight from HYD to BOM under 6500",
+    "expected_origin": "HYD",
+    "expected_destination": "BOM",
+    "budget": 6500
+  },
+  {
+    "id": "tc08",
+    "query": "Flight from CCU to DEL under 9000 with maximum 1 stop",
+    "expected_origin": "CCU",
+    "expected_destination": "DEL",
+    "budget": 9000,
+    "max_stops": 1
+  },
+  {
+    "id": "tc09",
+    "query": "I want a cheap flight from BLR to HYD",
+    "expected_origin": "BLR",
+    "expected_destination": "HYD"
+  },
+  {
+    "id": "tc10",
+    "query": "Non-stop flight from DEL to MAA under 10000",
+    "expected_origin": "DEL",
+    "expected_destination": "MAA",
+    "budget": 10000,
+    "max_stops": 0
+  }
+]
